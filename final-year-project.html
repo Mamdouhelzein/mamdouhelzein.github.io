@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MTV Signal Studio · Comparative Broadcast Monitoring System">
+  <title>Final Year Project | Mamdouh El Zein</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="topbar">
+      <div class="wrap">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">MEZ</span> Mamdouh El Zein</a>
+        <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="experience.html">Experience &amp; Activities</a><a href="projects.html">Projects</a><a href="internship.html">Internship</a><a href="final-year-project.html" aria-current="page">Final Year Project</a><a href="highlights.html">MSFEA Highlights</a></nav>
+      </div>
+    </div>
+    <div class="hero wrap"><h1>Final Year Project</h1><p>MTV Signal Studio · Comparative Broadcast Monitoring System</p></div>
+  </header>
+  <main id="main" class="wrap " tabindex="-1">
+
+    <section class="feature" aria-labelledby="fyp">
+      <p class="meta">American University of Beirut · Project 69 · Sponsored by MTV Lebanon</p>
+      <h2 id="fyp">MTV Signal Studio</h2>
+      <p class="lead">Our team built a Windows application to help broadcast operators distinguish planned black frames or silence from faults that appear only in the received broadcast.</p>
+      <p><strong>Team:</strong> Mamdouh El Zein, Mohamad Zein, Mahdi Zein, and Mazen Ezzeddine<br><strong>Advisors:</strong> Prof. Hussein El Jlailaty and Prof. Hussein Bakri</p>
+    </section>
+    <section class="section columns" aria-label="Problem and contribution">
+      <div><h2>The problem</h2><p>A monitor that watches only the received feed can flag an intentional fade to black or silence as a broadcast fault. Comparing the transmitted and received feeds gives operators the context they need to investigate an alert.</p></div>
+      <div><h2>My contribution</h2><p>I worked on the AI vision model and its integration into the monitoring application. I also conducted interviews with MTV staff to understand their monitoring workflow and the problems the system needed to solve.</p></div>
+    </section>
+    <section class="section" aria-labelledby="flow">
+      <h2 id="flow">How the system works</h2>
+      <ol class="steps">
+        <li><strong>Align the feeds</strong> Estimate transmission delay and match corresponding moments in the outgoing and received streams.</li>
+        <li><strong>Compare picture and sound</strong> Check video and individual audio channels for conditions that appear only on the received feed. The optional AI model adds visual evidence.</li>
+        <li><strong>Save the evidence</strong> Capture short clips around flagged incidents so an operator can review what happened.</li>
+      </ol>
+    </section>
+    <section class="section" aria-labelledby="results">
+      <h2 id="results">Controlled test results</h2>
+      <p>The system estimated a known 800 ms delay at 780 ms. It caught the injected black-screen and mute events and stayed quiet when the same conditions appeared in both feeds. A 45-second replay produced four incident packages.</p>
+      <p>In one test, the AI scan took 184 seconds for 151 seconds of video, leaving inference speed as an area for further work.</p>
+    </section>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Beirut, Lebanon</span>
+      <div class="footer-links">
+        <a href="mailto:elzeinmamdouh01@gmail.com">Email</a>
+        <a href="https://github.com/Mamdouhelzein">GitHub</a>
+        <a href="https://www.linkedin.com/in/mamdouh-el-zein-78b916306/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
